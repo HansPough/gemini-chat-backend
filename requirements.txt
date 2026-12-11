@@ -8,3 +8,4 @@
 # Do not add "--no-deps" to a requirement line: pip rejects the whole file
 # ("Invalid requirement"), so the Whisper server could never be installed from it.
 faster-whisper==1.2.1
+huggingface-hub>=0.21,<1

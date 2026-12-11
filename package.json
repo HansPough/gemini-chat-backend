@@ -11,7 +11,9 @@
     "start": "node server.js",
     "dev": "node --watch server.js",
     "start:ai": "node ai-service.js",
-    "dev:ai": "node --watch ai-service.js"
+    "dev:ai": "node --watch ai-service.js",
+    "start:all": "node scripts/start-all.js",
+    "start:all:no-whisper": "node scripts/start-all.js --no-whisper"
   },
   "dependencies": {
     "bcrypt": "^6.0.0",
